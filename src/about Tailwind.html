@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my dashboard</title>
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="index.css">
+
+   
+   
+  </head>
+  <body class="h-screen font-serif  bg-fuchsia-100 dark:bg-zinc-500">
+ <!-- تقسیم صفحه به سه قسمت اصلی -->
+    <div class="grid grid-rows-[auto,1fr] grid-cols-9 min-h-screen relative" id="drop">
+<!-- ساید بار -->
+      <div class="col-span-2 bg-neutral-100 text-sm dark:bg-slate-600 text-gray-700 dark:text-sky-400 min-h-screen" id="sidebar" style="height: 100%; overflow-y: auto;">
+     
+
+
+
+ <!-- welcome        -->
+        <div href="" class="flex items-center text-2xl text-pink-500 font-serif" style="margin-right: 5px; margin-top: 20px; margin-bottom: 20px;">
+          <img src="disturb_7621115.png" alt="" class="w-12 mr-2 " />welcome
+ <!-- dark&light         -->
+        <div class="main-bg " style="margin-left: 50px;"> 
+          <div class="container">
+            <button class="btn">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="current-logo">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+          </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="sun-logo">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+          </svg>
+            </button>
+          </div>
+          </div>
+        </div>
+        <div class="space-y-4">
+ <!-- erfan toofi                    -->         
+            <div id="dropdownWrapperErfan" class="relative">
+                <a href="#" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0;">
+                
+                  <div class="relative">
+                    <img src="photo_2024-12-28_02-33-51.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4">
+                   
+                    <div class="absolute bottom-0 right-0 left-9 w-3 h-3 bg-green-500 rounded-full border-2 border-white"></div>
+                  </div>
+                  <div>
+ 
+                    <p class="font-bold text-lg font-serif">Erfan Toofi</p>
+                    <span class="font-serif text-zinc-300 block">Admin</span>
+                  </div>
+                  <svg id="arrowIconErfan" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </a>
+                <div id="dropdownMenuErfan" class="mt-2 w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg hidden" style="border-radius: 0 50px 50px 0">
+                  <a href="user profile.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">user profile</a>
+                </div>
+              </div>
+              
+<!-- dashboard -->
+          <a href="dashboard.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+            <hr class="h-14 w-1 transition-all duration-300" />
+            <img src="chart_7106093.png" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+            <span class="font-bold text-lg">dashboard</span>
+          </a>
+
+          <div class="space-y-4">
+ <!-- element            -->
+            <div id="dropdownWrapperElements" class="relative">
+              <a href="" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0;">
+                <hr class="h-14 w-1 transition-all duration-300">
+                <img src="website-icon-vector-design-illustration-www-flat-symbol-logo-graphic-elements-app-ui-isolated-white-background-172632779.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4">
+                <span id="selectedTextElements" class="font-bold text-lg">element's</span>
+                <svg id="arrowIconElements" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+              <div id="dropdownMenuElements" class="mt-2 w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg hidden"style="border-radius: 0 27px 27px 0" >
+                <a href="button.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">button's</a>
+                <a href="about Tailwind.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">about Tailwind</a>
+                <a href="element of Tailwind.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">element of Tailwind</a>
+              </div>
+            </div>
+<!-- widget -->
+            <a href="widget.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+              <hr class="h-14 w-1 transition-all duration-300" />
+              <img src="web-widgets-and-hosting-server-w-logo-vector.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+              <span class="font-bold text-lg">widget's</span>
+            </a>
+<!-- form -->
+            <a href="form.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+              <hr class="h-14 w-1 transition-all duration-300" />
+              <img src="gettyimages-1474589317-612x612.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+              <span class="font-bold text-lg">form's</span>
+            </a>
+<!-- table             -->
+            <a href="table.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+              <hr class="h-14 w-1 transition-all duration-300" />
+              <img src="10130.png" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+              <span class="font-bold text-lg">table's</span>
+            </a>
+<!-- tage -->
+            <div id="dropdownWrapperTages" class="relative">
+              <a href="#" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0;">
+                <hr class="h-14 w-1 transition-all duration-300">
+                <img src="5552788.png" alt="User Image" class="w-12 h-12 rounded-full mr-4">
+                <span id="selectedTextTages" class="font-bold text-lg">tage's</span>
+                <svg id="arrowIconTages" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+              <div id="dropdownMenuTages" class="mt-2 w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg hidden" style="border-radius: 0 27px 27px 0">
+                <a href="sign in.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">sign in</a>
+                <a href="sign up.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">sign up</a>
+                <a href="404 error.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">404 error</a>
+                <a href="blank page.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">blank page</a>
+              </div>
+            </div>
+ <!-- chart            -->
+            <a href="chart.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+              <hr class="h-14 w-1 transition-all duration-300" />
+              <img src="isolated-pie-chart-in-blue-flat-icon-on-white-background-analysis-web-analytics-statistics-research-business-marketing-free-vector.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+              <span class="font-bold text-lg">chart's</span>
+            </a>
+
+            <div class="space-y-4">
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+<!-- نو بار -->
+      <div id="mainContent" class="col-span-7 h-full" style="position: fixed; top: 0; right: 0; left: 22.22%; height: 100%; overflow: hidden; background: #fff;">
+        <div class=" bg-neutral-300 flex justify-around  dark:bg-slate-800" style="height: 65px;" >
+<div class="flex">
+          <!-- منو -->
+        <svg width="30"height="30"viewBox="0 0 32 42"xmlns="http://www.w3.org/2000/svg"onclick="this.classList.toggle('active')" id="meno">
+          <g transform="matrix(1,0,0,1,-389.5,-264.004)">
+            <g id="arrow_left2">
+              <g transform="matrix(1,0,0,1,0,5)">
+                <path id="top"d="M390,270L420,270L420,270C420,270 420.195,250.19 405,265C389.805,279.81 390,279.967 390,279.967"/>
+              </g>
+              <g transform="matrix(1,1.22465e-16,1.22465e-16,-1,0.00024296,564.935)">
+                <path id="bottom"d="M390,270L420,270L420,270C420,270 420.195,250.19 405,265C389.805,279.81 390,279.967 390,279.967"
+                />
+              </g>
+              <path id="middle" d="M390,284.967L420,284.967" />
+            </g>
+          </g>
+        </svg>
+
+    <!-- سرچ -->
+          <div class="w-full max-w-md " style="margin-top: 5px;">
+            <form class="relative">
+                <input 
+                style="height: 40px; border-radius: 9px;"
+                    type="text" 
+                    placeholder="Search..." 
+                    class=" font-bold font-serif text-sm w-64  py-3 px-4 pl-10 text-gray-700 bg-white border border-gray-300 rounded-lg focus:drop-shadow-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500  dark:bg-gray-300  dark:border-gray-300"
+                />  
+                <button type="submit" class="absolute inset-y-0 left-0 flex items-center pl-3">
+                    <svg class="w-5 h-5 text-teal-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1110 2.5a7.5 7.5 0 016.65 14.15z" />
+                    </svg>
+                </button>
+            </form>
+        </div>
+  </div>
+  <div class="flex" style="margin-left: 150px;">
+<!-- پیام -->
+<div class="relative border-solid border-2 border-neutral-300 dark:border-slate-800 " style="width: 200px; height: 63px;" id="message">
+  <a href="" class="flex items-center">
+    <img src="message.png" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+    <p class="font-bold font-serif text-sm">message</p>
+    <svg id="felesh" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 dark:text-gray-300 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </a>
+  <div class="absolute left-0 hidden bg-gray-200 dark:bg-slate-900 border border-gray-300 dark:border-slate-800 rounded-md shadow-lg mt-2" style="border-radius:27px; width: 380px;">
+    <a href="" class="w-full text-left px-4 py-2 text-gray-800 dark:text-gray-200 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full flex items-center">
+      <img src="mahsa.jpg" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+      <div>
+        <p class="font-bold ery">mahsa-toofi send you a message</p>
+        <p class="ery">10 minutes ago</p>
+      </div>
+    </a>
+    <hr style="width: 290px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="" class="w-full text-left px-4 py-2 text-gray-800 dark:text-gray-200 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full flex items-center">
+      <img src="ali.jpg" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+      <div>
+        <p class="font-bold ery">Alireza-mti send you a message</p>
+        <p class="ery">15 minutes ago</p>
+      </div>
+    </a>
+    <hr style="width: 290px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="" class="w-full text-left px-4 py-2 text-gray-800 dark:text-gray-200 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full flex items-center">
+      <img src="mim.jpg" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+      <div>
+        <p class="font-bold ery">Mim-nour send you a message</p>
+        <p class="ery">10 minutes ago</p>
+      </div>
+    </a>
+    <hr style="width: 290px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="" class="block w-full px-4 py-2 text-gray-800 dark:text-gray-200 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full font-bold text-center">
+      see all notification's
+    </a>
+  </div>
+</div>
+
+
+<!-- نوتیف -->
+<div class="relative border-solid border-2 border-neutral-300 block" style="width: 190px; height: 63px;" id="notification">
+  <a href="#" class="flex items-center">
+    <img src="5.png" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+    <p class="font-bold font-serif text-sm"> notification </p>
+    <svg id="arrowIconTages" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </a>
+  <div class="dropdown-content absolute left-0 w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg mt-2 hidden" style="border-radius: 27px; width: 200px;">
+    <a href="dashboard.html" class="block  text-left px-4 py-2 text-gray-800 hover:bg-slate-100 rounded-full font-bold font-serif"> profile updated
+      <p class="font-light ery ">10 minutes ago</p>
+    </a>
+     <hr style="width: 140px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="#" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100 rounded-full font-bold">new user added
+      <p class="font-light ery ">15 minutes ago</p>
+    </a>
+     <hr style="width: 140px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="#" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100 rounded-full font-bold"> password changed
+      <p class="font-light ery">20 minutes ago</p>
+    </a>
+     <hr style="width: 140px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="#" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100 rounded-full font-bold">
+      see all notifications
+    </a>
+  </div>
+</div>
+
+<!-- پروفایل -->
+<div class="relative border-solid border-2 border-neutral-300 block" style="width: 200px; height: 63px; " id="ery">
+  <a href="#" class="flex items-center" id="dropdownWrapperErfanToofiUnique">
+    <img src="photo_2024-12-28_02-33-51.jpg" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+    <p class="font-bold font-serif text-sm">Erfan Toofi</p>
+    <svg id="arrowIconErfanToofiUnique" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </a>
+  <div id="dropdownMenuErfanToofiUnique" class="dropdown-content absolute left-0 hidden w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg mt-2" style="border-radius:27px;">
+    <a href="user profile.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 27px;">My Profile</a>
+    <hr style="width: 160px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="Settings.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 27px;">Settings</a>
+    <hr style="width: 160px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    
+    <a href="Log out.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 27px;">Log out</a>
+  </div>
+</div>
+</div>
+
+        </div >
+    <!-- صفحه اصلی     -->
+        <div id="asli" class="h-full overflow-y-scroll bg-fuchsia-100 dark:bg-zinc-500 transition-all duration-300" style="padding: 1rem;">
+<!-- Background Colors &Text Colors -->
+<div class="flex">
+    <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2 me-4">
+      <p class="font-bold">Background Colors</p>
+      <div class="bg-rose-500">bg-Rose</div>
+      <div class="bg-pink-400">bg-pink</div>
+      <div class="bg-fuchsia-500">bg-Fuchsia</div>
+      <div class="bg-purple-500">bg-Purple</div>
+      <div class="bg-violet-500">bg-Violet</div>
+      <div class="bg-indigo-600">bg-Indigo</div>
+      <div class="bg-blue-600">bg-Blue</div>
+      <div class="bg-sky-500">bg-Sky</div>
+      <div class="bg-cyan-400">bg-Cyan</div>
+      <div class="bg-teal-400">bg-Teal</div>
+      <div class="bg-emerald-400">bg-Emerald</div>
+      <div class="bg-green-400">bg-Green</div>
+    </div>
+    <div  class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2 me-4">
+      <p class="font-bold">Text Colors</p>
+      <div class="text-rose-500 ">text-Rose</div>
+      <div class="text-pink-400 ">text-pink</div>
+      <div class="text-fuchsia-500 ">text-Fuchsia</div>
+      <div class="text-purple-500 ">text-Purple</div>
+      <div class="text-violet-500 ">text-Violet</div>
+      <div class="text-indigo-600 ">text-Indigo</div>
+      <div class="text-blue-600 ">text-Blue</div>
+      <div class="text-sky-500 ">text-Sky</div>
+      <div class="text-cyan-400 ">text-Cyan</div>
+      <div class="text-teal-400 ">text-Teal</div>
+      <div class="text-emerald-400 ">text-Emerald</div>
+      <div class="text-green-400 ">text-Green</div>
+    </div>
+</div> <br> 
+<!-- Headings &  Display Headings -->
+<div class="flex">
+    <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-3 me-4">
+      <p class="font-bold">Headings</p>
+      <div class="text-2xl text-red-500 m-5" style="font-size: 45px;">h1 Heading</div>
+      <div class="text-xl text-red-500 m-5" style="font-size: 35px;">h2 Heading</div>
+      <div class="text-lg text-red-500 m-5" style="font-size: 25px;">h3 Heading</div>
+      <div class="text-base text-red-500 m-5" style="font-size: 15px;">h4 Heading</div>
+      <div class="text-sm text-red-500 m-5" style="font-size: 10px;">h5 Heading</div>
+      <div class="text-2xl text-red-500 m-5" style="font-size: 45px;">.h1 Heading</div>
+      <div class="text-xl text-red-500 m-5" style="font-size: 35px;">.h2 Heading</div>
+      <div class="text-lg text-red-500 m-5" style="font-size: 25px;">.h3 Heading</div>
+      <div class="text-base text-red-500 m-5" style="font-size: 15px;">.h4 Heading</div>
+      <div class="text-sm  text-red-500 m-5" style="font-size: 10px;">.h5 Heading</div>
+    </div>
+    <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2 me-4">
+      <p class="font-bold">Display Headings</p>
+      <div style="font-size: 100px;" class="text-red-500">Display 1</div>
+      <div class="text-red-500" style="font-size: 80px;">Display 2</div>
+      <div class="text-red-500" style="font-size: 60px;">Display 3</div>
+      <div class="text-red-500" style="font-size: 40px;">Display 4</div>
+      <div class="text-red-500" style="font-size: 20px;">Display 5</div>
+      <div class="text-red-500" style="font-size: 10px;">Display 6</div>
+    </div>
+</div> <br> 
+<!-- Text Elements & Blockquotes -->
+<div class="flex">
+      <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-4 me-4">
+        <p class="font-bold">Text Elements</p>
+        <div class="dark:text-red-500">This is a standard paragraph</div>
+        <div class="dark:text-red-500">You can use the mark tag to <span class="dark:bg-emerald-100 bg-pink-500">highlight</span>  text.</div>
+        <div class="dark:text-red-500">You can use the mark tag to <span class="dark:bg-emerald-100 bg-pink-500">highlight</span>  text.</div>
+        <div class="dark:text-red-500 line-through">This line of text is meant to be treated as deleted text.</div>
+        <div class="dark:text-red-500 line-through">This line of text is meant to be treated as no longer accurate.</div>
+        <div class="dark:text-red-500 underline">This line of text is meant to be treated as an addition to the document.</div>
+        <div class="dark:text-red-500 underline">This line of text will render as underlined.</div>
+        <div class="dark:text-red-500">This line of text is meant to be treated as fine print.</div>
+        <div class="dark:text-red-500 font-bold">This line rendered as bold text.</div>
+        <div class="dark:text-red-500 bg-blue-700">This line rendered as italicized text.</div>
+
+      </div>
+      <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-4 me-4">
+        <p class="font-bold">Blockquotes</p>
+        <div class=" border border-3 border-slate-500 p-3">
+          <p>A well-known quote, contained in a blockquote element.</p>
+          <p class="relative text-lg text-gray-800 before:content-['-']  before:text-black"> Someone famous in Source Title</p>
+        </div> <br>
+        <div class="border border-3 border-slate-500 p-3 text-center">
+          <p>A well-known quote, contained in a blockquote element.</p>
+          <p class="relative text-lg text-gray-800 before:content-['-'] before:text-black">
+            Someone famous in Source Title
+          </p>
+        </div> <br>
+        <div class="border border-3 border-slate-500 p-3 text-right">
+          <p>A well-known quote, contained in a blockquote element.</p>
+          <p class="relative text-lg text-gray-800 before:content-['-'] before:text-black">
+            Someone famous in Source Title
+          </p>
+        </div>
+      </div>
+</div> <br> 
+<!-- Unstyled List & Description List -->
+<div class="flex">
+      <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-4 me-4">
+        <p class="font-bold">Unstyled List</p>
+        <div class="p-2">
+          This is a list.
+          It appears completely unstyled.
+          Structurally, it's still a list.
+          However, this style only applies to immediate child elements.
+          Nested lists:
+          <p class="relative pl-8 before:content-[''] before:absolute before:w-3 before:h-3 before:bg-blue-500 before:rounded-full before:left-0 before:top-1/2 before:-translate-y-1/2">
+            are unaffected by this style
+          </p>
+          <p class="relative pl-8 before:content-[''] before:absolute before:w-3 before:h-3 before:bg-blue-500 before:rounded-full before:left-0 before:top-1/2 before:-translate-y-1/2">
+            will still show a bullet
+          </p>
+          <p class="relative pl-8 before:content-[''] before:absolute before:w-3 before:h-3 before:bg-blue-500 before:rounded-full before:left-0 before:top-1/2 before:-translate-y-1/2">
+            and have appropriate left margin
+          </p>
+          This may still come in handy in some situations.
+        </div>
+        
+      </div>
+      <div class="bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-4 me-4">
+        <p class="font-bold">Description List</p>
+        <table class="w-full ">
+          <tbody>
+            <tr>
+              <th class="  text-left">Description lists</th> 
+              <th class="  text-left">A description list is perfect for defining terms.</th>
+             
+            </tr>
+         
+        
+            <tr>
+              <td class="text-left ">Term</td> 
+              <td class="text-left ">Definition for the term.</td>
+             
+            </tr>
+            <tr>
+              <td class="text-left ">Another term</td>
+              <td class="text-left ">This definition is short, so no extra paragraphs or anything.</td>
+              
+            </tr>
+            <tr>
+              <td class="text-left ">Truncated term</td> 
+              <td class="text-left ">This can be useful when space is tight. Adds an ellipsis at the end.</td>
+              
+            </tr>
+            <tr>
+              <td class="text-left">Nesting</td>
+              <td class="text-left ">Nested list</td>
+              <td class="text-left ">Nested definition list.</td>
+             
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+</div><br>  
+<!-- Basic List Group  &  Flush List Group -->
+<div class="flex">
+      <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-4 me-4">
+        <p class="font-bold">Basic List Group</p> <br>
+        <table class="w-full border-2 border-slate-500 ">
+          <tbody>
+
+            <tr>
+              <td class="text-left border-2 border-slate-500">An item</td> 
+            </tr>
+            <tr>
+              <td class="text-left  border-2 border-slate-500">A second item</td>
+            </tr>
+            <tr>
+              <td class="text-left  border-2 border-slate-500">A third item</td> 
+            </tr>
+            <tr>
+              <td class="text-left border-2 border-slate-500">A fourth item</td>
+            </tr>
+            <tr>
+              <td class="text-left border-2 border-slate-500">And a fifth one</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-4 me-4">
+        <p class="font-bold">Flush List Group</p> <br>
+        <div>An item</div>
+        <hr class="border-t-2 border-slate-500">
+        <div>A second item</div>
+        <hr class="border-t-2 border-slate-500">
+        <div>A third item</div>
+        <hr class="border-t-2 border-slate-500">
+        <div>A fourth item</div>
+        <hr class="border-t-2 border-slate-500">
+        <div>And a fifth one</div>
+        <hr class="border-t-2 border-slate-500">
+
+
+      </div>
+</div><br> 
+  
+<footer class="border-collapse border-4 border-emerald-200 bg-emerald-200 dark:bg-slate-800 mt-7 ms-10 w-[92%] h-auto text-lg p-8 rounded-md">
+  <span class="flex justify-center items-center ery font-bold text-xl text-gray-800 dark:text-gray-200">Power by: Erfan Toofi</span>
+</footer>
+<br>
+
+
+
+      </div>
+    </div>
+   
+   
+    
+ <script>
+    // dark mood
+    if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark', 'night'); 
+} 
+
+const btn = document.querySelector('.btn');
+const root = document.documentElement;
+
+btn.addEventListener('click', () => {
+  if (root.classList.contains('dark')) {
+    root.classList.remove('dark', 'night'); 
+    localStorage.setItem('theme', 'light');
+  } else {
+    root.classList.add('dark', 'night'); 
+    localStorage.setItem('theme', 'dark');
+  }
+});
+
+
+
+
+  //  message
+    document.addEventListener("DOMContentLoaded", () => {
+    const messageDropdownWrapper = document.getElementById("message");
+    const messageArrowIcon = document.getElementById("felesh");
+    const messageDropdownContent = messageDropdownWrapper.querySelector("div");
+
+    messageDropdownWrapper.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        const isHidden = messageDropdownContent.classList.contains("hidden");
+
+        if (isHidden) {
+            messageDropdownContent.classList.remove("hidden");
+            messageDropdownContent.style.maxHeight = messageDropdownContent.scrollHeight + "px";
+            messageDropdownContent.style.opacity = "1";
+            messageDropdownContent.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            messageArrowIcon.classList.add("rotate-180");
+        } else {
+            messageDropdownContent.style.maxHeight = "0";
+            messageDropdownContent.style.opacity = "0";
+            messageDropdownContent.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            messageArrowIcon.classList.remove("rotate-180");
+            setTimeout(() => {
+                messageDropdownContent.classList.add("hidden");
+            }, 300);
+        }
+    });
+    document.addEventListener("click", (e) => {
+        if (!messageDropdownWrapper.contains(e.target)) {
+            messageDropdownContent.style.maxHeight = "0";
+            messageDropdownContent.style.opacity = "0";
+            messageDropdownContent.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            messageArrowIcon.classList.remove("rotate-180");
+
+            setTimeout(() => {
+                messageDropdownContent.classList.add("hidden");
+            }, 300);
+        }
+    });
+    const messageLinks = messageDropdownContent.querySelectorAll("a");
+    messageLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+            e.stopPropagation();
+        });
+    });
+});
+
+// notification
+document.getElementById('notification').addEventListener('click', function (event) {
+    event.preventDefault();  
+
+    const dropdownMenuNotification = this.querySelector('.dropdown-content');
+    const arrowIconNotification = this.querySelector('#arrowIconTages');
+
+    if (dropdownMenuNotification.classList.contains('show')) {
+        dropdownMenuNotification.classList.remove('show');
+        setTimeout(function () {
+            dropdownMenuNotification.classList.add('hidden');
+        }, 300); 
+        arrowIconNotification.style.transform = "rotate(0deg)";
+    } else {
+        dropdownMenuNotification.classList.remove('hidden');
+        setTimeout(function () {
+            dropdownMenuNotification.classList.add('show');
+        }, 10); 
+        arrowIconNotification.style.transform = "rotate(180deg)";
+    }
+});
+const notificationLinks = document.querySelectorAll('.dropdown-content a');
+notificationLinks.forEach(link => {
+    link.addEventListener('click', function (event) {
+        event.stopPropagation();
+    });
+});
+
+document.addEventListener('click', function (event) {
+    const dropdownMenuNotification = document.querySelector('.dropdown-content');
+    const arrowIconNotification = document.querySelector('#arrowIconTages');
+    if (!event.target.closest('#notification')) {
+        if (dropdownMenuNotification && dropdownMenuNotification.classList.contains('show')) {
+            dropdownMenuNotification.classList.remove('show');
+            setTimeout(function () {
+                dropdownMenuNotification.classList.add('hidden');
+            }, 300); 
+            arrowIconNotification.style.transform = "rotate(0deg)";
+        }
+    }
+});
+
+// meno
+document.getElementById("meno").addEventListener("click", function() {
+ 
+  var sidebar = document.getElementById("sidebar");
+  var mainContent = document.getElementById("mainContent");
+
+  
+  if (sidebar.classList.contains("col-span-2")) {
+    
+   
+    sidebar.classList.remove("col-span-2");
+    sidebar.classList.add("hidden");
+
+    mainContent.classList.remove("col-span-7");
+    mainContent.classList.add("col-span-9"); 
+  } else {
+    
+    sidebar.classList.remove("hidden");
+    sidebar.classList.add("col-span-2");
+  
+    mainContent.classList.remove("col-span-9");
+    mainContent.classList.add("col-span-7");
+  }
+});
+
+// profile
+const dropdownWrapperErfanToofiUnique = document.getElementById('dropdownWrapperErfanToofiUnique');
+const dropdownMenuErfanToofiUnique = document.getElementById('dropdownMenuErfanToofiUnique');
+const arrowIconErfanToofiUnique = document.getElementById('arrowIconErfanToofiUnique');
+
+const toggleDropdown = () => {
+    const isHidden = dropdownMenuErfanToofiUnique.classList.contains('hidden');
+    if (isHidden) {
+        dropdownMenuErfanToofiUnique.classList.remove('hidden');
+        dropdownMenuErfanToofiUnique.classList.add('show');
+        arrowIconErfanToofiUnique.style.transform = 'rotate(180deg)';
+    } else {
+        closeDropdown();
+    }
+};
+const closeDropdown = () => {
+    dropdownMenuErfanToofiUnique.classList.remove('show');
+    setTimeout(() => {
+        dropdownMenuErfanToofiUnique.classList.add('hidden');
+    }, 300);
+    arrowIconErfanToofiUnique.style.transform = 'rotate(0deg)';
+};
+
+dropdownWrapperErfanToofiUnique.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation(); 
+    toggleDropdown();
+});
+document.addEventListener('click', (e) => {
+    if (!dropdownWrapperErfanToofiUnique.contains(e.target)) {
+        closeDropdown();
+    }
+});
+const menuLinksErfanToofi = dropdownMenuErfanToofiUnique.querySelectorAll('a');
+menuLinksErfanToofi.forEach(link => {
+    link.addEventListener('click', (e) => {
+        e.stopPropagation();
+    });
+});
+
+
+// erfan toofi
+document.addEventListener("DOMContentLoaded", () => {
+    const dropdownWrapperErfanUnique = document.getElementById("dropdownWrapperErfan");
+    const dropdownMenuErfanUnique = document.getElementById("dropdownMenuErfan");
+    const arrowIconErfanUnique = document.getElementById("arrowIconErfan");
+
+    dropdownWrapperErfanUnique.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        const isHidden = dropdownMenuErfanUnique.classList.contains("hidden");
+        if (isHidden) {
+            dropdownMenuErfanUnique.classList.remove("hidden", "dropdown-leave-active");
+            dropdownMenuErfanUnique.style.maxHeight = dropdownMenuErfanUnique.scrollHeight + "px";
+            dropdownMenuErfanUnique.style.opacity = "1";
+            dropdownMenuErfanUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            arrowIconErfanUnique.classList.add("rotate-180");
+        } else {
+            dropdownMenuErfanUnique.style.maxHeight = "0";
+            dropdownMenuErfanUnique.style.opacity = "0";
+            dropdownMenuErfanUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            setTimeout(() => {
+                dropdownMenuErfanUnique.classList.add("hidden");
+            }, 200); 
+            arrowIconErfanUnique.classList.remove("rotate-180");
+        }
+    });
+    document.addEventListener("click", (e) => {
+        if (!dropdownWrapperErfanUnique.contains(e.target)) {
+            dropdownMenuErfanUnique.style.maxHeight = "0";
+            dropdownMenuErfanUnique.style.opacity = "0";
+            dropdownMenuErfanUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            setTimeout(() => {
+                dropdownMenuErfanUnique.classList.add("hidden");
+            }, 200);
+            arrowIconErfanUnique.classList.remove("rotate-180");
+        }
+    });
+    const dropdownLinksErfan = dropdownMenuErfanUnique.querySelectorAll("a");
+    dropdownLinksErfan.forEach((link) => {
+        link.addEventListener("click", (e) => {
+            e.stopPropagation();
+        });
+    });
+});
+
+// element
+document.getElementById('dropdownWrapperElements').addEventListener('click', function (event) {
+    event.preventDefault();
+
+    const dropdownMenuElements = this.querySelector('#dropdownMenuElements');
+    const arrowIconElements = this.querySelector('#arrowIconElements');
+
+    if (dropdownMenuElements.classList.contains('show')) {
+        dropdownMenuElements.classList.remove('show');
+        dropdownMenuElements.classList.add('hidden'); 
+        arrowIconElements.style.transform = "rotate(0deg)"; 
+    } else {
+        dropdownMenuElements.classList.remove('hidden');
+        dropdownMenuElements.classList.add('show'); 
+        arrowIconElements.style.transform = "rotate(180deg)"; 
+    }
+});
+
+const dropdownLinks = document.querySelectorAll('#dropdownMenuElements a');
+dropdownLinks.forEach(link => {
+    link.addEventListener('click', function (event) {
+        event.stopPropagation();
+    });
+});
+
+document.addEventListener('click', function (event) {
+    const dropdownMenuElements = document.querySelector('#dropdownMenuElements');
+    const arrowIconElements = document.querySelector('#arrowIconElements');
+    if (!event.target.closest('#dropdownWrapperElements')) {
+        if (dropdownMenuElements && dropdownMenuElements.classList.contains('show')) {
+            dropdownMenuElements.classList.remove('show');
+            dropdownMenuElements.classList.add('hidden');
+            arrowIconElements.style.transform = "rotate(0deg)";
+        }
+    }
+});
+
+
+// tage
+document.addEventListener("DOMContentLoaded", () => {
+    const dropdownWrapperTagesUnique = document.getElementById("dropdownWrapperTages");
+    const dropdownMenuTagesUnique = document.getElementById("dropdownMenuTages");
+    const arrowIconTagesUnique = document.getElementById("arrowIconTages");
+
+    dropdownWrapperTagesUnique.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        const isHidden = dropdownMenuTagesUnique.classList.contains("hidden");
+        if (isHidden) {
+            dropdownMenuTagesUnique.classList.remove("hidden", "dropdown-leave-active");
+            dropdownMenuTagesUnique.style.maxHeight = dropdownMenuTagesUnique.scrollHeight + "px";
+            dropdownMenuTagesUnique.style.opacity = "1";
+            dropdownMenuTagesUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            arrowIconTagesUnique.classList.add("rotate-180");
+        } else {
+            dropdownMenuTagesUnique.style.maxHeight = "0";
+            dropdownMenuTagesUnique.style.opacity = "0";
+            dropdownMenuTagesUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+
+            setTimeout(() => {
+                dropdownMenuTagesUnique.classList.add("hidden");
+            }, 200); 
+            arrowIconTagesUnique.classList.remove("rotate-180");
+        }
+    });
+    document.addEventListener("click", (e) => {
+        if (!dropdownWrapperTagesUnique.contains(e.target)) {
+            dropdownMenuTagesUnique.style.maxHeight = "0";
+            dropdownMenuTagesUnique.style.opacity = "0";
+            dropdownMenuTagesUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+
+            setTimeout(() => {
+                dropdownMenuTagesUnique.classList.add("hidden");
+            }, 200);
+
+            arrowIconTagesUnique.classList.remove("rotate-180");
+        }
+    });
+    const dropdownLinksTages = dropdownMenuTagesUnique.querySelectorAll("a");
+    dropdownLinksTages.forEach((link) => {
+        link.addEventListener("click", (e) => {
+            e.stopPropagation();
+        });
+    });
+});
+
+</script>
+  </body>
+</html>

@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+
+a:hover hr {
+    background-color: #fd1494;
+    width: 5%;
+    border-radius: 0 20px 20px 0;
+  }
+  
+  .dropdown-enter {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  .dropdown-enter-active {
+    transform: scaleY(1);
+    opacity: 1;
+    transition: transform 0.2s ease-out, opacity 0.2s ease-out;
+  }
+  .dropdown-leave-active {
+    transform: scaleY(0);
+    opacity: 0;
+    transition: transform 0.2s ease-in, opacity 0.2s ease-in;
+  }
+  
+  .dropdown-enter {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  .dropdown-enter-active {
+    transform: scaleY(1);
+    opacity: 1;
+    transition: transform 0.2s ease-out, opacity 0.2s ease-out;
+  }
+  .dropdown-leave-active {
+    transform: scaleY(0);
+    opacity: 0;
+    transition: transform 0.2s ease-in, opacity 0.2s ease-in;
+  }
+  
+  svg {
+    fill-rule: evenodd;
+    clip-rule: evenodd;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-miterlimit: 1.5;
+    cursor:pointer;
+    margin-top: 8px;
+  }
+  
+  svg path {
+    fill: none;
+    stroke: rgb(46, 58, 172);
+    stroke-width: 3px;
+    
+  }
+  html.dark svg path{
+      stroke: #f5f5f7;
+  }
+  
+  #top,
+  #bottom {
+    stroke-dasharray: 30, 75.39;
+    transition: all 0.6s cubic-bezier(0.6, 0.33, 0.67, 1.29);
+  }
+  
+  svg.active #top,
+  svg.active #bottom {
+    stroke-dasharray: 75.39;
+    stroke-dashoffset: -60;
+  }
+  
+  #arrowIconErfanToofiUnique {
+  transition: transform 0.3s ease;
+  }
+  
+  .dropdown-content {
+  visibility: hidden; 
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s 0.3s; 
+  }
+  
+  
+  .dropdown-content.show {
+  visibility: visible; 
+  opacity: 1;
+  transform: translateY(0); 
+  transition: opacity 0.3s ease, transform 0.3s ease; 
+  }
+  
+  
+  
+  .hidden {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  }
+  
+  .rotate-180 {
+  transform: rotate(180deg);
+  transition: transform 0.3s ease;
+  }
+  
+  
+  a:hover {
+   
+    color: #0400fd; 
+  }
+  
+  /* dark&light */
+  
+  
+  .container {
+  
+  background-image:url(https://media1.thehungryjpeg.com/thumbs/800_3489330_e9feb83b25db66955cb4a39b71205e2ece6c1942.jpg);
+  background-size: cover;
+  width: 100px;
+  height: 50px;
+  border-radius: 800px;
+  margin: 0 auto;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  transition: all 2s;
+  box-shadow: 1px 12px 20px 0px #ccc;
+  }
+  
+  .btn {
+  position: absolute;
+  border: none;
+  width: 50px;
+  height: 50px;
+  transform: translateX(100%);
+  border-radius: 1000px;
+  box-shadow: -5px -5px 20px 0px #00000059, inset -5px -3px 20px 0px #0000004a;
+  transition: all 1s ease-out; 
+  background-color: #c1eef5c9;
+  font-size: 60px;
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  }
+  
+  .sun-logo {
+  width:0;
+  height:0;
+  color: #cccccc;
+  }
+  
+  .current-logo {
+  width: 35px;
+  color: #808080b3;
+  transition: all 2s ease-out
+  }
+  .sun-logo, .current-logo {
+  transition: all 2s ease-out;
+  }
+  
+  
+  .night .current-logo {
+  width: 0;
+  height: 0;
+  color: #808080b3;
+  transition: all 2s ease-out;
+  }
+  
+  .night .sun-logo {
+  width: 35px;
+  height: 35px;
+  color: #cccccc;
+  transition: all 2s ease-out;
+  margin-bottom: 4px;
+  }
+  
+  .night .btn {
+  transform: translateX(0%);
+  background-color: #00000040;
+  box-shadow: 5px 0px 20px 0px #fdfdfd8a, inset 12px 0px 20px 0px #fff6;
+  }
+  
+  .night .container{
+  /*   background-color: black; */
+  /*   background-image: url(https://wallpapercave.com/wp/wp2610854.png); */
+  background-image: url(https://rare-gallery.com/thumbnail/426862-night-sky-trees-stars-valley-dark-crescent-moon.jpg);
+  background-size: cover;
+  }
+  
+  /* حالت دارک مود */
+  html.dark #message {
+      border-color: #2c3e50; /* slate-800 */
+     
+    }
+    
+    html.dark #notification {
+      border-color: #2c3e50; /* slate-800 */
+     
+    }
+    html.dark #ery {
+      border-color: #2c3e50; /* slate-800 */
+     
+    }
+    html.dark p{
+      color: #fdd7d7;
+    }
+    html.dark  .ery{
+      color: #fdd7d7;
+
+    }
+    .ery2{
+      text-decoration: none;
+      border-radius: 10px;
+    
+    }
+    .custom-svg-color {
+      stroke: #ec4899; /* رنگ دلخواه */
+    }
+
+    
+    
+    

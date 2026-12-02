@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my dashboard</title>
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="index.css">
+
+   
+   
+  </head>
+  <body class="h-screen font-serif  bg-fuchsia-100 dark:bg-zinc-500">
+    <!-- تقسیم صفحه به سه قسمت -->
+    <div class="grid grid-rows-[auto,1fr] grid-cols-9 min-h-screen relative" id="drop">
+      <!-- ساید بار -->
+      <div class="col-span-2 bg-neutral-100 text-sm dark:bg-slate-600 text-gray-700 dark:text-sky-400 min-h-screen" id="sidebar" style="height: 100%; overflow-y: auto;">
+     
+
+
+
+ <!-- welcome        -->
+        <div href="" class="flex items-center text-2xl text-pink-500 font-serif" style="margin-right: 5px; margin-top: 20px; margin-bottom: 20px;">
+          <img src="disturb_7621115.png" alt="" class="w-12 mr-2 " />welcome
+ <!-- dark&light         -->
+        <div class="main-bg " style="margin-left: 50px;"> 
+          <div class="container">
+            <button class="btn">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="current-logo">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+          </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="sun-logo">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+          </svg>
+            </button>
+          </div>
+          </div>
+        </div>
+        <div class="space-y-4">
+ <!-- erfan toofi                    -->         
+            <div id="dropdownWrapperErfan" class="relative">
+                <a href="#" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0;">
+                
+                  <div class="relative">
+                    <img src="photo_2024-12-28_02-33-51.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4">
+                   
+                    <div class="absolute bottom-0 right-0 left-9 w-3 h-3 bg-green-500 rounded-full border-2 border-white"></div>
+                  </div>
+                  <div>
+ 
+                    <p class="font-bold text-lg font-serif">Erfan Toofi</p>
+                    <span class="font-serif text-zinc-300 block">Admin</span>
+                  </div>
+                  <svg id="arrowIconErfan" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </a>
+                <div id="dropdownMenuErfan" class="mt-2 w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg hidden" style="border-radius: 0 50px 50px 0">
+                  <a href="user profile.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">user profile</a>
+                </div>
+              </div>
+              
+<!-- dashboard -->
+          <a href="dashboard.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+            <hr class="h-14 w-1 transition-all duration-300" />
+            <img src="chart_7106093.png" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+            <span class="font-bold text-lg">dashboard</span>
+          </a>
+
+          <div class="space-y-4">
+ <!-- element            -->
+            <div id="dropdownWrapperElements" class="relative">
+              <a href="" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0;">
+                <hr class="h-14 w-1 transition-all duration-300">
+                <img src="website-icon-vector-design-illustration-www-flat-symbol-logo-graphic-elements-app-ui-isolated-white-background-172632779.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4">
+                <span id="selectedTextElements" class="font-bold text-lg">element's</span>
+                <svg id="arrowIconElements" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+              <div id="dropdownMenuElements" class="mt-2 w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg hidden"style="border-radius: 0 27px 27px 0" >
+                <a href="button.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">button's</a>
+                <a href="about Tailwind.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">about Tailwind</a>
+                <a href="element of Tailwind.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">element of Tailwind</a>
+              </div>
+            </div>
+<!-- widget -->
+            <a href="widget.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+              <hr class="h-14 w-1 transition-all duration-300" />
+              <img src="web-widgets-and-hosting-server-w-logo-vector.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+              <span class="font-bold text-lg">widget's</span>
+            </a>
+<!-- form -->
+            <a href="form.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+              <hr class="h-14 w-1 transition-all duration-300" />
+              <img src="gettyimages-1474589317-612x612.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+              <span class="font-bold text-lg">form's</span>
+            </a>
+<!-- table             -->
+            <a href="table.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+              <hr class="h-14 w-1 transition-all duration-300" />
+              <img src="10130.png" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+              <span class="font-bold text-lg">table's</span>
+            </a>
+<!-- tage -->
+            <div id="dropdownWrapperTages" class="relative">
+              <a href="#" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0;">
+                <hr class="h-14 w-1 transition-all duration-300">
+                <img src="5552788.png" alt="User Image" class="w-12 h-12 rounded-full mr-4">
+                <span id="selectedTextTages" class="font-bold text-lg">tage's</span>
+                <svg id="arrowIconTages" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+              <div id="dropdownMenuTages" class="mt-2 w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg hidden" style="border-radius: 0 27px 27px 0">
+                <a href="sign in.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">sign in</a>
+                <a href="sign up.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">sign up</a>
+                <a href="404 error.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">404 error</a>
+                <a href="blank page.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 0 50px 50px 0">blank page</a>
+              </div>
+            </div>
+ <!-- chart            -->
+            <a href="chart.html" class="flex items-center p-1 hover:bg-sky-200 hover:cursor-pointer" style="border-radius: 0 50px 50px 0">
+              <hr class="h-14 w-1 transition-all duration-300" />
+              <img src="isolated-pie-chart-in-blue-flat-icon-on-white-background-analysis-web-analytics-statistics-research-business-marketing-free-vector.jpg" alt="User Image" class="w-12 h-12 rounded-full mr-4" />
+              <span class="font-bold text-lg">chart's</span>
+            </a>
+
+            <div class="space-y-4">
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+<!-- نو بار -->
+      <div id="mainContent" class="col-span-7 h-full" style="position: fixed; top: 0; right: 0; left: 22.22%; height: 100%; overflow: hidden; background: #fff;">
+        <div class=" bg-neutral-300 flex justify-around  dark:bg-slate-800" style="height: 65px;" >
+<div class="flex">
+          <!-- منو -->
+        <svg width="30"height="30"viewBox="0 0 32 42"xmlns="http://www.w3.org/2000/svg"onclick="this.classList.toggle('active')" id="meno">
+          <g transform="matrix(1,0,0,1,-389.5,-264.004)">
+            <g id="arrow_left2">
+              <g transform="matrix(1,0,0,1,0,5)">
+                <path id="top"d="M390,270L420,270L420,270C420,270 420.195,250.19 405,265C389.805,279.81 390,279.967 390,279.967"/>
+              </g>
+              <g transform="matrix(1,1.22465e-16,1.22465e-16,-1,0.00024296,564.935)">
+                <path id="bottom"d="M390,270L420,270L420,270C420,270 420.195,250.19 405,265C389.805,279.81 390,279.967 390,279.967"
+                />
+              </g>
+              <path id="middle" d="M390,284.967L420,284.967" />
+            </g>
+          </g>
+        </svg>
+
+    <!-- سرچ -->
+          <div class="w-full max-w-md " style="margin-top: 5px;">
+            <form class="relative">
+                <input 
+                style="height: 40px; border-radius: 9px;"
+                    type="text" 
+                    placeholder="Search..." 
+                    class=" font-bold font-serif text-sm w-64  py-3 px-4 pl-10 text-gray-700 bg-white border border-gray-300 rounded-lg focus:drop-shadow-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500  dark:bg-gray-300  dark:border-gray-300"
+                />  
+                <button type="submit" class="absolute inset-y-0 left-0 flex items-center pl-3">
+                    <svg class="w-5 h-5 text-teal-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1110 2.5a7.5 7.5 0 016.65 14.15z" />
+                    </svg>
+                </button>
+            </form>
+        </div>
+  </div>
+  <div class="flex" style="margin-left: 150px;">
+<!-- پیام -->
+<div class="relative border-solid border-2 border-neutral-300 dark:border-slate-800 " style="width: 200px; height: 63px;" id="message">
+  <a href="" class="flex items-center">
+    <img src="message.png" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+    <p class="font-bold font-serif text-sm">message</p>
+    <svg id="felesh" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 dark:text-gray-300 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </a>
+  <div class="absolute left-0 hidden bg-gray-200 dark:bg-slate-900 border border-gray-300 dark:border-slate-800 rounded-md shadow-lg mt-2" style="border-radius:27px; width: 380px;">
+    <a href="" class="w-full text-left px-4 py-2 text-gray-800 dark:text-gray-200 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full flex items-center">
+      <img src="mahsa.jpg" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+      <div>
+        <p class="font-bold ery">mahsa-toofi send you a message</p>
+        <p class="ery">10 minutes ago</p>
+      </div>
+    </a>
+    <hr style="width: 290px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="" class="w-full text-left px-4 py-2 text-gray-800 dark:text-gray-200 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full flex items-center">
+      <img src="ali.jpg" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+      <div>
+        <p class="font-bold ery">Alireza-mti send you a message</p>
+        <p class="ery">15 minutes ago</p>
+      </div>
+    </a>
+    <hr style="width: 290px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="" class="w-full text-left px-4 py-2 text-gray-800 dark:text-gray-200 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full flex items-center">
+      <img src="mim.jpg" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+      <div>
+        <p class="font-bold ery">Mim-nour send you a message</p>
+        <p class="ery">10 minutes ago</p>
+      </div>
+    </a>
+    <hr style="width: 290px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="" class="block w-full px-4 py-2 text-gray-800 dark:text-gray-200 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-full font-bold text-center">
+      see all notification's
+    </a>
+  </div>
+</div>
+
+
+<!-- نوتیف -->
+<div class="relative border-solid border-2 border-neutral-300 block" style="width: 190px; height: 63px;" id="notification">
+  <a href="#" class="flex items-center">
+    <img src="5.png" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+    <p class="font-bold font-serif text-sm"> notification </p>
+    <svg id="arrowIconTages" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </a>
+  <div class="dropdown-content absolute left-0 w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg mt-2 hidden" style="border-radius: 27px; width: 200px;">
+    <a href="dashboard.html" class="block  text-left px-4 py-2 text-gray-800 hover:bg-slate-100 rounded-full font-bold font-serif"> profile updated
+      <p class="font-light ery ">10 minutes ago</p>
+    </a>
+     <hr style="width: 140px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="#" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100 rounded-full font-bold">new user added
+      <p class="font-light ery ">15 minutes ago</p>
+    </a>
+     <hr style="width: 140px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="#" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100 rounded-full font-bold"> password changed
+      <p class="font-light ery">20 minutes ago</p>
+    </a>
+     <hr style="width: 140px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="#" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100 rounded-full font-bold">
+      see all notifications
+    </a>
+  </div>
+</div>
+
+<!-- پروفایل -->
+<div class="relative border-solid border-2 border-neutral-300 block" style="width: 200px; height: 63px; " id="ery">
+  <a href="#" class="flex items-center" id="dropdownWrapperErfanToofiUnique">
+    <img src="photo_2024-12-28_02-33-51.jpg" alt="" class="w-12 h-12 mt-2 mr-4 ml-2 rounded-full">
+    <p class="font-bold font-serif text-sm">Erfan Toofi</p>
+    <svg id="arrowIconErfanToofiUnique" xmlns="http://www.w3.org/2000/svg" class="ml-auto h-6 w-6 text-gray-700 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </a>
+  <div id="dropdownMenuErfanToofiUnique" class="dropdown-content absolute left-0 hidden w-full bg-gray-200 border border-gray-300 rounded-md shadow-lg mt-2" style="border-radius:27px;">
+    <a href="user profile.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 27px;">My Profile</a>
+    <hr style="width: 160px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    <a href="Settings.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 27px;">Settings</a>
+    <hr style="width: 160px; height: 1px; border: none; border-top: 1px solid rgb(133, 128, 128); margin-left: auto; margin-right: auto; display: block;">
+    
+    <a href="Log out.html" class="block w-full text-left px-4 py-2 text-gray-800 hover:bg-slate-100" style="border-radius: 27px;">Log out</a>
+  </div>
+</div>
+</div>
+
+        </div >
+   <!-- صفحه اصلی      -->
+        <div id="asli" class="h-full overflow-y-scroll bg-fuchsia-100 dark:bg-zinc-500 transition-all duration-300" style="padding: 1rem;">
+         
+          <div class="p-4  ">
+<!-- Basic Buttons  &  Outline Buttons -->
+   <div class="flex">
+            <div class="p-2 bg-emerald-200 dark:bg-slate-800 w-[480px] me-4 rounded-lg">
+              <p class="font-bold">Basic Buttons</p>
+              <button class="bg-red-600  p-2 border-4  border-emerald-200 w-20 m-1">red</button>
+              <button class="bg-slate-600  p-2 border-4  border-emerald-200 w-20">slate</button>
+              <button class="bg-green-500  p-2 border-4  border-emerald-200 w-20">green</button>
+              <button class="bg-pink-500  p-2 border-4  border-emerald-200 w-20">pink</button> <br>
+              <button class="bg-yellow-300  p-2 border-4  border-emerald-200 w-20">yellow</button>
+              <button class="bg-blue-500  p-2 border-4  border-emerald-200 w-20">blue</button>
+              <button class="bg-violet-400  p-2 border-4  border-emerald-200 w-20">violet</button>
+              <button class="bg-gray-900  p-2 border-4 text-white  border-emerald-200 w-20">gray</button>
+              <button class="bg-emerald-200  p-2 border-4 dark:bg-slate-800  border-emerald-200 hover:text-red-500 w-20" >none</button>
+
+            </div>
+            <div class="p-2 bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg ">
+              <p class="font-bold">Outline Buttons</p>
+              <button class="bg-emerald-200 rounded-lg p-2 border-4 m-1 border-red-600 dark:bg-slate-800 w-20">red</button>
+              <button class="bg-emerald-200 rounded-lg p-2 border-4  border-slate-600 dark:bg-slate-800 w-20">slate</button>
+              <button class="bg-emerald-200 rounded-lg p-2 border-4  border-green-500 dark:bg-slate-800 w-20">green</button>
+              <button class="bg-emerald-200 rounded-lg p-2 border-4  border-pink-500 dark:bg-slate-800 w-20">pink</button> <br>
+              <button class="bg-emerald-200 rounded-lg p-2 border-4  border-yellow-300 dark:bg-slate-800 w-20">yellow</button>
+              <button class="bg-emerald-200 rounded-lg p-2 border-4  border-blue-500 dark:bg-slate-800 w-20">blue</button>
+              <button class="bg-emerald-200 rounded-lg p-2 border-4  border-violet-400 dark:bg-slate-800 w-20">violet</button>
+              <button class="bg-emerald-200 rounded-lg p-2 border-4 text-red-600  border-gray-900 dark:bg-slate-800 w-20">gray</button>
+              <button class="bg-emerald-200 rounded-lg p-2 border-4 border-emerald-200 dark:bg-slate-800 dark:border-slate-800 w-20   hover:text-red-500" >none</button>
+
+            </div>
+     </div> <br>
+<!-- Rounded Buttons   &   Buttons Size -->
+     <div class="flex">
+            <div class="p-2 bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg me-4">
+              <p class="font-bold">Rounded Buttons</p>
+              <button class="bg-red-600  p-2 border-4  border-emerald-200 w-20 m-1 rounded-full">red</button>
+              <button class="bg-slate-600  p-2 border-4  border-emerald-200 w-20 rounded-full">slate</button>
+              <button class="bg-green-500  p-2 border-4  border-emerald-200 w-20 rounded-full">green</button>
+              <button class="bg-pink-500  p-2 border-4  border-emerald-200 w-20 rounded-full">pink</button> <br>
+              <button class="bg-yellow-300  p-2 border-4  border-emerald-200 w-20 rounded-full">yellow</button>
+              <button class="bg-blue-500  p-2 border-4  border-emerald-200 w-20 rounded-full">blue</button>
+              <button class="bg-violet-400  p-2 border-4  border-emerald-200 w-20 rounded-full">violet</button>
+              <button class="bg-gray-900  p-2 border-4 text-white  border-emerald-200 w-20 rounded-full">gray</button>
+              <button class="bg-emerald-200  p-2 border-4 dark:bg-slate-800 rounded-full  border-emerald-200 hover:text-red-500 w-20" >none</button>
+
+            </div>
+            <div class="p-2 bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg me-4">
+              <p class="font-bold">Buttons Size</p>
+              <button class="w-[400px] h-[40px] rounded-lg text-white text-2xl border-4 border-red-600 bg-red-600 p-2"> text-2xl</button>
+              <button class="w-[200px] h-[30px] rounded-lg text-white mt-5 text-xl border-4 border-red-600 bg-red-600"> text-2xl</button>
+              <button class="w-[200px] h-[30px] rounded-lg text-white mt-5 text-lg border-4 border-red-600 bg-red-600"> text-2xl</button>
+              <button class="w-[400px] h-[20px] rounded-lg text-white mt-5 text-sm border-4 border-red-600 bg-red-600"> text-2xl</button>
+            </div>
+    </div> <br>
+<!-- Icon Buttons  &     Icon Buttons Size -->
+    <div class="flex">
+            <div class="p-2 bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg me-4">
+              <p class="font-bold">Icon Buttons</p>
+              <button type="submit" class=" bg-red-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+                
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 border-2 border-red-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 dark:border-slate-800 hover:bg-emerald-300 border-2 border-emerald-200 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button>
+              <button type="submit" class=" bg-green-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+                
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 border-2 border-green-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="green" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button>
+              <button type="submit" class=" bg-pink-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+                
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 border-2 border-pink-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="pink" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button> <br>
+              <button type="submit" class=" bg-yellow-300 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+                
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 border-2 border-yellow-300 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="yellow" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button> 
+              <button type="submit" class=" bg-blue-300 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+                
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 border-2 border-blue-300 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="blue" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button> 
+              <button type="submit" class=" bg-black p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+                
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 border-2 border-black p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button> 
+            </div>
+            <div class="p-2 bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg me-4">
+              <p class="font-bold">Icon Buttons Size</p>
+              <button type="submit" class=" bg-red-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 border-2 border-red-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button>
+              <button type="submit" class=" bg-red-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 border-2 border-red-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button>
+              <button type="submit" class=" bg-red-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button>
+              <button type="submit" class=" bg-emerald-200 dark:bg-slate-800 border-2 border-red-600 p-2 rounded-full" >
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch "><circle cx="12" cy="12" r="7"></circle><polyline points="12 9 12 12 13.5 13.5"></polyline></svg>
+              </button>
+            </div>
+    </div> <br>
+
+<!-- Buttons Size   &   icon left -->
+    <div class="flex">
+            <div  class="p-2 bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg me-4">
+              <p class="font-bold">Buttons Size</p>
+              <div class="flex p-1 ">
+                <button type="submit" class="bg-red-600 me-1 p-2 rounded-lg flex items-center justify-center w-[150px] text-lg gap-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                  class="feather feather-watch">
+                    <circle cx="12" cy="12" r="7"></circle>
+                    <polyline points="12 9 12 12 13.5 13.5"></polyline>
+                  </svg>
+                  <span>icon left</span>
+                </button>
+                <button type="submit" class="bg-emerald-200 me-1 dark:bg-slate-800 hover:bg-gray-300 dark:hover:bg-gray-300 border-2 border-red-600 p-2 rounded-lg flex items-center justify-center w-[150px] text-lg gap-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                  class="feather feather-watch">
+                    <circle cx="12" cy="12" r="7"></circle>
+                    <polyline points="12 9 12 12 13.5 13.5"></polyline>
+                  </svg>
+                  <span class="text-red-600">icon left</span>
+                </button>
+                <button type="submit" class="bg-red-600 p-2 rounded-lg flex items-center justify-center w-[150px] text-lg gap-2">
+                  <span>icon left</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                  class="feather feather-watch">
+                    <circle cx="12" cy="12" r="7"></circle>
+                    <polyline points="12 9 12 12 13.5 13.5"></polyline>
+                  </svg>
+                </button>
+                
+              </div> 
+              <button type="submit" class="bg-emerald-200 me-1 dark:bg-slate-800 hover:bg-gray-300 dark:hover:bg-gray-300 border-2 border-red-600 p-2 rounded-lg flex items-center justify-center w-[150px] text-lg gap-2">
+                <span class="text-red-600">icon left</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-watch">
+                  <circle cx="12" cy="12" r="7"></circle>
+                  <polyline points="12 9 12 12 13.5 13.5"></polyline>
+                </svg>
+              </button>
+            </div>
+            <div class="p-2 bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg me-4">
+              <p class="font-bold"> Block Button</p> <br>
+              <button class="bg-blue-600 text-white font-bold py-2 px-4 rounded w-full mb-4">
+                 Button
+              </button> 
+              <button class="bg-emerald-200 dark:bg-slate-800 border-2 border-blue-500 hover:bg-blue-500 dark:hover:bg-blue-500 dark:border-emerald-200 text-white font-bold py-2 px-4 rounded w-full">
+                Button
+             </button>
+            </div>
+    </div> <br>
+<!-- Basic Button Group   &    Mixed Button Group   -->
+    <div class="flex">
+            <div class="p-2 bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg me-4">
+              <p class="font-bold">Basic Button Group</p>
+              <div class="flex justify-center m-10">
+                <button class="bg-blue-500 hover:bg-red-400 dark:hover:bg-red-400 text-white px-4 py-2 rounded-l">
+                 left
+                </button>
+                <button class="bg-blue-500 hover:bg-red-400 dark:hover:bg-red-400 text-white px-4 py-2">
+                 middle
+                </button>
+                <button class="bg-blue-500 hover:bg-red-400 dark:hover:bg-red-400 text-white px-4 py-2 rounded-r">
+                  right
+                </button>
+              </div>
+              
+            </div> 
+            <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2">
+              <p class="font-bold">Mixed Button Group</p>
+              <div class="flex justify-center m-10 ">
+                <button class="bg-yellow-400 hover:bg-red-400 dark:hover:bg-red-400 text-white px-4 py-2 rounded-l ">
+                 left
+                </button>
+                <button class="bg-teal-400 hover:bg-red-400 dark:hover:bg-red-400 text-white px-4 py-2">
+                  midle
+                </button>
+                <button class="bg-red-700 hover:bg-red-400 dark:hover:bg-red-400 text-white px-4 py-2 rounded-r">
+                 right
+                </button>
+              </div>
+            </div>
+   </div> <br>
+<!-- Outlined Button Group   &   Checkbox Button Group  -->
+   <div class="flex">
+            <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2 ">
+              <p class="font-bold">Outlined Button Group</p>
+              <div class="flex justify-center m-10">
+                <button class="bg-emerald-200 border-3 dark:bg-slate-800  hover:bg-red-400 dark:hover:bg-red-400 text-black px-4 py-2 rounded-l" style="border: solid red 3px; border-radius: 20px 0 0 20px;">
+                 left
+                </button>
+                <button class="bg-emerald-200 border-3 dark:bg-slate-800  hover:bg-red-400 dark:hover:bg-red-400 text-black px-4 py-2" style="border: solid red 3px;">
+                 middle
+                </button>
+                <button class="bg-emerald-200 border-3 dark:bg-slate-800  hover:bg-red-400 dark:hover:bg-red-400 text-black px-4 py-2" style="border: solid red 3px; border-radius: 0 20px 20px 0;">
+                  right
+                </button>
+              </div>
+            </div>
+            <div  class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2 " style="margin-left: 15px;">
+              <p class="font-bold">Checkbox Button Group</p>
+              <div class="flex justify-center m-10">
+                <button class="bg-emerald-200 border-3 dark:bg-slate-800  hover:bg-red-400 dark:hover:bg-red-400 text-black px-4 py-2 rounded-l" style="border: solid red 3px; border-radius: 20px 0 0 20px; width: 100px;">
+                 checkbox1
+                </button>
+                <button class="bg-emerald-200 border-3 dark:bg-slate-800  hover:bg-red-400 dark:hover:bg-red-400 text-black px-4 py-2" style="border: solid red 3px; width: 100px;">
+                 checkbox2
+                </button>
+                <button class="bg-emerald-200 border-3 dark:bg-slate-800  hover:bg-red-400 dark:hover:bg-red-400 text-black px-4 py-2" style="border: solid red 3px; border-radius: 0 20px 20px 0; width: 100px;">
+                  checkbox3
+                </button>
+              </div>
+            </div>
+   </div> <br>
+<!-- Radio Button Group   &   Button Toolbar   -->
+   <div class="flex">
+            <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2 me-4 ">
+              <p class="font-bold">Radio Button Group</p>
+              <div class="flex justify-center m-10">
+                <button class="bg-emerald-200 border-3 dark:bg-slate-800  hover:bg-red-400 dark:hover:bg-red-400 text-black px-4 py-2 rounded-l" style="border: solid red 3px; width: 100px;">
+                 radio1
+                </button>
+                <button class="bg-emerald-200 border-3 dark:bg-slate-800  hover:bg-red-400 dark:hover:bg-red-400 text-black px-4 py-2" style="border: solid red 3px;width: 100px;">
+                 radio2
+                </button>
+                <button class="bg-emerald-200 border-3 dark:bg-slate-800  hover:bg-red-400 dark:hover:bg-red-400 text-black px-4 py-2" style="border: solid red 3px;width: 100px; ">
+                  radio3
+                </button>
+              </div>
+            </div>
+            <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2 ">
+              <p class="font-bold">Button Toolbar</p>
+              <button class="border-3 border-red-600 bg-red-600 p-4 rounded-xl mt-4">1</button>
+              <button class="border-3 border-red-600 bg-red-600 p-4 rounded-xl ">2</button>
+              <button class="border-3 border-red-600 bg-red-600 p-4 rounded-xl ">3</button>
+              <button class="border-3 border-red-600 bg-red-600 p-4 rounded-xl ">4</button>
+              <button class=" p-4 rounded-xl ">5</button>
+              <button class=" p-4 rounded-xl ">6</button>
+              <button class=" p-4 rounded-xl ">7</button>
+              <button class="border-3 border-blue-600 bg-blue-600 p-4 rounded-xl ">8</button>
+            </div>
+   </div> <br>
+<!-- Vertical Button Group   &   Vertical Button Group (Checkbox & Radio)   -->
+   <div class="flex">
+            <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2 me-4">
+              <p class="font-bold">Vertical Button Group</p>
+              <div class="flex justify-center space-x-10 m-10">
+                <div class="flex flex-col justify-center items-center">
+                  <button class="bg-blue-500 hover:bg-red-400 w-[100px] dark:hover:bg-red-400 text-white px-4 py-2 border-b border-white">
+                    top
+                  </button>
+                  <button class="bg-blue-500 hover:bg-red-400 w-[100px] dark:hover:bg-red-400 text-white px-4 py-2 border-b border-white">
+                    middle
+                  </button>
+                  <button class="bg-blue-500 hover:bg-red-400 w-[100px] dark:hover:bg-red-400 text-white px-4 py-2">
+                    bottom
+                  </button>
+                </div>
+            
+                <div class="flex flex-col justify-center items-center">
+                  <button class="bg-yellow-400 hover:bg-red-400 w-[100px] dark:hover:bg-red-400 text-white px-4 py-2 border-b border-white">
+                    left
+                  </button>
+                  <button class="bg-teal-400 hover:bg-red-400 w-[100px] dark:hover:bg-red-400 text-white px-4 py-2 border-b border-white">
+                    middle
+                  </button>
+                  <button class="bg-red-700 hover:bg-red-400 w-[100px] dark:hover:bg-red-400 text-white px-4 py-2">
+                    right
+                  </button>
+                </div>
+              </div>
+              
+              
+
+            </div>
+            <div class=" bg-emerald-200 dark:bg-slate-800 w-[480px] rounded-lg p-2 ">
+              <p class="font-bold">Vertical Button Group (Checkbox & Radio)</p>
+              <div class="flex justify-center space-x-10 m-10">
+                
+                <div class="flex flex-col justify-center items-center">
+                  <button class="bg-emerald-200 dark:bg-slate-800 hover:bg-red-400 w-[200px] border-2 border-red-400 dark:hover:bg-red-400 text-white px-4 py-2  ">
+                    checkbox1
+                  </button>
+                  <button class="bg-emerald-200 dark:bg-slate-800 hover:bg-red-400 w-[200px] border-2 border-red-400 dark:hover:bg-red-400 text-white px-4 py-2 ">
+                    checkbox2
+                  </button>
+                  <button class="bg-emerald-200 dark:bg-slate-800 hover:bg-red-400 w-[200px] border-2 border-red-400 dark:hover:bg-red-400 text-white px-4 py-2">
+                    checkbox3
+                  </button>
+                </div>
+              
+                <div class="flex flex-col justify-center items-center">
+                  <button class="bg-red-400 hover:bg-red-400 w-[120px] border-2 border-red-400 dark:hover:bg-red-400 text-white px-4 py-2  ">
+                    radio1
+                  </button>
+                  <button class="bg-emerald-200 dark:bg-slate-800 hover:bg-red-400 w-[120px] border-2 border-red-400 dark:hover:bg-red-400 text-white px-4 py-2 ">
+                    radio2
+                  </button>
+                  <button class="bg-emerald-200 dark:bg-slate-800 hover:bg-red-400 w-[120px] border-2 border-red-400 dark:hover:bg-red-400 text-white px-4 py-2">
+                    radio3
+                  </button>
+                </div>
+              </div>
+            </div>
+    </div>
+          </div>
+
+        <footer class="border-collapse border-4 border-emerald-200 bg-emerald-200 dark:bg-slate-800 mt-7 ms-10 w-[92%] h-auto text-lg p-8 rounded-md">
+            <span class="flex justify-center items-center ery font-bold text-xl text-gray-800 dark:text-gray-200">Power by: Erfan Toofi</span>
+        </footer>
+        <br>
+          
+      </div>
+        
+    </div>
+   
+   
+    
+ <script>
+    
+
+// dark mood
+    if (localStorage.getItem('theme') === 'dark') {
+  document.documentElement.classList.add('dark', 'night'); 
+} 
+
+const btn = document.querySelector('.btn');
+const root = document.documentElement;
+
+btn.addEventListener('click', () => {
+  if (root.classList.contains('dark')) {
+    root.classList.remove('dark', 'night');
+    localStorage.setItem('theme', 'light');
+  } else {
+    root.classList.add('dark', 'night'); 
+    localStorage.setItem('theme', 'dark');
+  }
+});
+
+
+
+
+  //  message
+    document.addEventListener("DOMContentLoaded", () => {
+    const messageDropdownWrapper = document.getElementById("message");
+    const messageArrowIcon = document.getElementById("felesh");
+    const messageDropdownContent = messageDropdownWrapper.querySelector("div");
+
+    messageDropdownWrapper.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        const isHidden = messageDropdownContent.classList.contains("hidden");
+
+        if (isHidden) {
+            messageDropdownContent.classList.remove("hidden");
+            messageDropdownContent.style.maxHeight = messageDropdownContent.scrollHeight + "px";
+            messageDropdownContent.style.opacity = "1";
+            messageDropdownContent.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            messageArrowIcon.classList.add("rotate-180");
+        } else {
+            messageDropdownContent.style.maxHeight = "0";
+            messageDropdownContent.style.opacity = "0";
+            messageDropdownContent.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            messageArrowIcon.classList.remove("rotate-180");
+            setTimeout(() => {
+                messageDropdownContent.classList.add("hidden");
+            }, 300);
+        }
+    });
+    document.addEventListener("click", (e) => {
+        if (!messageDropdownWrapper.contains(e.target)) {
+            messageDropdownContent.style.maxHeight = "0";
+            messageDropdownContent.style.opacity = "0";
+            messageDropdownContent.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            messageArrowIcon.classList.remove("rotate-180");
+
+            setTimeout(() => {
+                messageDropdownContent.classList.add("hidden");
+            }, 300);
+        }
+    });
+    const messageLinks = messageDropdownContent.querySelectorAll("a");
+    messageLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+            e.stopPropagation();
+        });
+    });
+});
+
+// notification
+document.getElementById('notification').addEventListener('click', function (event) {
+    event.preventDefault();  
+
+    const dropdownMenuNotification = this.querySelector('.dropdown-content');
+    const arrowIconNotification = this.querySelector('#arrowIconTages');
+
+    if (dropdownMenuNotification.classList.contains('show')) {
+        dropdownMenuNotification.classList.remove('show');
+        setTimeout(function () {
+            dropdownMenuNotification.classList.add('hidden');
+        }, 300); 
+        arrowIconNotification.style.transform = "rotate(0deg)";
+    } else {
+        dropdownMenuNotification.classList.remove('hidden');
+        setTimeout(function () {
+            dropdownMenuNotification.classList.add('show');
+        }, 10); 
+        arrowIconNotification.style.transform = "rotate(180deg)";
+    }
+});
+const notificationLinks = document.querySelectorAll('.dropdown-content a');
+notificationLinks.forEach(link => {
+    link.addEventListener('click', function (event) {
+        event.stopPropagation();
+    });
+});
+
+document.addEventListener('click', function (event) {
+    const dropdownMenuNotification = document.querySelector('.dropdown-content');
+    const arrowIconNotification = document.querySelector('#arrowIconTages');
+    if (!event.target.closest('#notification')) {
+        if (dropdownMenuNotification && dropdownMenuNotification.classList.contains('show')) {
+            dropdownMenuNotification.classList.remove('show');
+            setTimeout(function () {
+                dropdownMenuNotification.classList.add('hidden');
+            }, 300); 
+            arrowIconNotification.style.transform = "rotate(0deg)";
+        }
+    }
+});
+
+// meno
+document.getElementById("meno").addEventListener("click", function() {
+ 
+  var sidebar = document.getElementById("sidebar");
+  var mainContent = document.getElementById("mainContent");
+
+  
+  if (sidebar.classList.contains("col-span-2")) {
+    
+   
+    sidebar.classList.remove("col-span-2");
+    sidebar.classList.add("hidden");
+
+    mainContent.classList.remove("col-span-7");
+    mainContent.classList.add("col-span-9"); 
+  } else {
+    
+    sidebar.classList.remove("hidden");
+    sidebar.classList.add("col-span-2");
+  
+    mainContent.classList.remove("col-span-9");
+    mainContent.classList.add("col-span-7");
+  }
+});
+
+// profile
+const dropdownWrapperErfanToofiUnique = document.getElementById('dropdownWrapperErfanToofiUnique');
+const dropdownMenuErfanToofiUnique = document.getElementById('dropdownMenuErfanToofiUnique');
+const arrowIconErfanToofiUnique = document.getElementById('arrowIconErfanToofiUnique');
+
+const toggleDropdown = () => {
+    const isHidden = dropdownMenuErfanToofiUnique.classList.contains('hidden');
+    if (isHidden) {
+        dropdownMenuErfanToofiUnique.classList.remove('hidden');
+        dropdownMenuErfanToofiUnique.classList.add('show');
+        arrowIconErfanToofiUnique.style.transform = 'rotate(180deg)';
+    } else {
+        closeDropdown();
+    }
+};
+const closeDropdown = () => {
+    dropdownMenuErfanToofiUnique.classList.remove('show');
+    setTimeout(() => {
+        dropdownMenuErfanToofiUnique.classList.add('hidden');
+    }, 300);
+    arrowIconErfanToofiUnique.style.transform = 'rotate(0deg)';
+};
+
+dropdownWrapperErfanToofiUnique.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation(); 
+    toggleDropdown();
+});
+document.addEventListener('click', (e) => {
+    if (!dropdownWrapperErfanToofiUnique.contains(e.target)) {
+        closeDropdown();
+    }
+});
+const menuLinksErfanToofi = dropdownMenuErfanToofiUnique.querySelectorAll('a');
+menuLinksErfanToofi.forEach(link => {
+    link.addEventListener('click', (e) => {
+        e.stopPropagation();
+    });
+});
+
+
+// erfan toofi
+document.addEventListener("DOMContentLoaded", () => {
+    const dropdownWrapperErfanUnique = document.getElementById("dropdownWrapperErfan");
+    const dropdownMenuErfanUnique = document.getElementById("dropdownMenuErfan");
+    const arrowIconErfanUnique = document.getElementById("arrowIconErfan");
+
+    dropdownWrapperErfanUnique.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        const isHidden = dropdownMenuErfanUnique.classList.contains("hidden");
+        if (isHidden) {
+            dropdownMenuErfanUnique.classList.remove("hidden", "dropdown-leave-active");
+            dropdownMenuErfanUnique.style.maxHeight = dropdownMenuErfanUnique.scrollHeight + "px";
+            dropdownMenuErfanUnique.style.opacity = "1";
+            dropdownMenuErfanUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            arrowIconErfanUnique.classList.add("rotate-180");
+        } else {
+            dropdownMenuErfanUnique.style.maxHeight = "0";
+            dropdownMenuErfanUnique.style.opacity = "0";
+            dropdownMenuErfanUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            setTimeout(() => {
+                dropdownMenuErfanUnique.classList.add("hidden");
+            }, 200); 
+            arrowIconErfanUnique.classList.remove("rotate-180");
+        }
+    });
+    document.addEventListener("click", (e) => {
+        if (!dropdownWrapperErfanUnique.contains(e.target)) {
+            dropdownMenuErfanUnique.style.maxHeight = "0";
+            dropdownMenuErfanUnique.style.opacity = "0";
+            dropdownMenuErfanUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            setTimeout(() => {
+                dropdownMenuErfanUnique.classList.add("hidden");
+            }, 200);
+            arrowIconErfanUnique.classList.remove("rotate-180");
+        }
+    });
+    const dropdownLinksErfan = dropdownMenuErfanUnique.querySelectorAll("a");
+    dropdownLinksErfan.forEach((link) => {
+        link.addEventListener("click", (e) => {
+            e.stopPropagation();
+        });
+    });
+});
+
+// element
+document.getElementById('dropdownWrapperElements').addEventListener('click', function (event) {
+    event.preventDefault();
+
+    const dropdownMenuElements = this.querySelector('#dropdownMenuElements');
+    const arrowIconElements = this.querySelector('#arrowIconElements');
+
+    if (dropdownMenuElements.classList.contains('show')) {
+        dropdownMenuElements.classList.remove('show');
+        dropdownMenuElements.classList.add('hidden'); 
+        arrowIconElements.style.transform = "rotate(0deg)"; 
+    } else {
+        dropdownMenuElements.classList.remove('hidden');
+        dropdownMenuElements.classList.add('show'); 
+        arrowIconElements.style.transform = "rotate(180deg)"; 
+    }
+});
+
+const dropdownLinks = document.querySelectorAll('#dropdownMenuElements a');
+dropdownLinks.forEach(link => {
+    link.addEventListener('click', function (event) {
+        event.stopPropagation();
+    });
+});
+
+document.addEventListener('click', function (event) {
+    const dropdownMenuElements = document.querySelector('#dropdownMenuElements');
+    const arrowIconElements = document.querySelector('#arrowIconElements');
+    if (!event.target.closest('#dropdownWrapperElements')) {
+        if (dropdownMenuElements && dropdownMenuElements.classList.contains('show')) {
+            dropdownMenuElements.classList.remove('show');
+            dropdownMenuElements.classList.add('hidden');
+            arrowIconElements.style.transform = "rotate(0deg)";
+        }
+    }
+});
+
+
+// tage
+document.addEventListener("DOMContentLoaded", () => {
+    const dropdownWrapperTagesUnique = document.getElementById("dropdownWrapperTages");
+    const dropdownMenuTagesUnique = document.getElementById("dropdownMenuTages");
+    const arrowIconTagesUnique = document.getElementById("arrowIconTages");
+
+    dropdownWrapperTagesUnique.addEventListener("click", (e) => {
+        e.preventDefault();
+
+        const isHidden = dropdownMenuTagesUnique.classList.contains("hidden");
+        if (isHidden) {
+            dropdownMenuTagesUnique.classList.remove("hidden", "dropdown-leave-active");
+            dropdownMenuTagesUnique.style.maxHeight = dropdownMenuTagesUnique.scrollHeight + "px";
+            dropdownMenuTagesUnique.style.opacity = "1";
+            dropdownMenuTagesUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+            arrowIconTagesUnique.classList.add("rotate-180");
+        } else {
+            dropdownMenuTagesUnique.style.maxHeight = "0";
+            dropdownMenuTagesUnique.style.opacity = "0";
+            dropdownMenuTagesUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+
+            setTimeout(() => {
+                dropdownMenuTagesUnique.classList.add("hidden");
+            }, 200); 
+            arrowIconTagesUnique.classList.remove("rotate-180");
+        }
+    });
+    document.addEventListener("click", (e) => {
+        if (!dropdownWrapperTagesUnique.contains(e.target)) {
+            dropdownMenuTagesUnique.style.maxHeight = "0";
+            dropdownMenuTagesUnique.style.opacity = "0";
+            dropdownMenuTagesUnique.style.transition = "max-height 0.3s ease, opacity 0.3s ease";
+
+            setTimeout(() => {
+                dropdownMenuTagesUnique.classList.add("hidden");
+            }, 200);
+
+            arrowIconTagesUnique.classList.remove("rotate-180");
+        }
+    });
+    const dropdownLinksTages = dropdownMenuTagesUnique.querySelectorAll("a");
+    dropdownLinksTages.forEach((link) => {
+        link.addEventListener("click", (e) => {
+            e.stopPropagation();
+        });
+    });
+});
+
+</script>
+  </body>
+</html>

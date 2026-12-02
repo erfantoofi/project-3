@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-light bg-cover bg-no-repeat" style="background-image: url('بکگراند.webp');">
+    <div class="flex items-center justify-center min-h-screen">
+        <div class="card bg-slate-400 bg-opacity-40 p-8 shadow-lg rounded-xl w-full max-w-md">
+            <h3 class="text-center text-white mb-6 text-2xl">Sign up</h3>
+            <form onsubmit="return validateForm()">
+               
+                <div class="mb-4">
+                    <label for="username" class="block text-white text-sm mb-2">Username</label>
+                    <input type="text" id="username" class="w-full px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Enter your username" required>
+                    <div class="text-red-500 text-sm mt-1 hidden" id="usernameError">Username must be at least 8 characters long.</div>
+                </div>
+
+              
+                <div class="mb-4">
+                    <label for="password" class="block text-white text-sm mb-2">Password</label>
+                    <input type="password" id="password" class="w-full px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Enter your password" required>
+                    <div class="text-red-500 text-sm mt-1 hidden" id="passwordError">Password must be at least 15 characters long, contain at least one uppercase letter, one lowercase letter, and one special character (@, #, $).</div>
+                </div>
+
+               
+                <div class="mb-4">
+                    <label for="email" class="block text-white text-sm mb-2">Email address</label>
+                    <input type="email" id="email" class="w-full px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="yourname@gmail.com" required>
+                </div>
+
+                
+                <div class="mb-4 flex items-center">
+                    <input type="checkbox" id="remember" class="form-checkbox h-4 w-4 text-blue-500">
+                    <label for="remember" class="text-white text-sm ml-2">Remember me</label>
+                </div>
+
+             
+                <button type="submit" class="w-full py-2 px-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">Sign up</button>
+            </form>
+            <hr class="my-4 border-gray-400">
+            <p class="text-center text-white text-sm">
+                Don't have an account? <a href="#" class="text-blue-500 hover:text-blue-700">Sign Up</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function validateForm() {
+            const username = document.getElementById('username').value;
+            const usernameError = document.getElementById('usernameError');
+            const password = document.getElementById('password').value;
+            const passwordError = document.getElementById('passwordError');
+
+            let isValid = true;
+
+            
+            if (username.length < 8) {
+                usernameError.classList.remove('hidden');
+                document.getElementById('username').classList.add('border-red-500');
+                isValid = false;
+            } else {
+                usernameError.classList.add('hidden');
+                document.getElementById('username').classList.remove('border-red-500');
+            }
+
+            
+            const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$]).{15,}$/;
+            if (!passwordRegex.test(password)) {
+                passwordError.classList.remove('hidden');
+                document.getElementById('password').classList.add('border-red-500');
+                isValid = false;
+            } else {
+                passwordError.classList.add('hidden');
+                document.getElementById('password').classList.remove('border-red-500');
+            }
+
+            return isValid;
+        }
+    </script>
+</body>
+</html>
